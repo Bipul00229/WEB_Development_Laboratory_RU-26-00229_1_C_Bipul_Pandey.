@@ -1,0 +1,108 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f5f9;
+}
+
+/* Header */
+
+header {
+    background-color: #153e75;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #222;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Sections */
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+/* Headings */
+
+h2 {
+    color: #153e75;
+}
+
+/* Event Image */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #153e75;
+    color: white;
+}
+
+/* Footer */
+
+footer {
+    background-color: #153e75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    section {
+        width: 85%;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+}
